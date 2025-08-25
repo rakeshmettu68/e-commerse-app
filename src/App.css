@@ -1,0 +1,14 @@
+   .main-bg{
+    background-color:'#03fc6b';
+    background-size:cover;
+    height:100vh;
+    display:flex;
+    justify-content: center;
+   
+  }
+  *{
+    box-sizing: border-box;
+  }
+  body{
+    margin:0px
+  }

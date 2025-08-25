@@ -1,0 +1,37 @@
+.cart-bg{
+    display:flex;
+    
+    justify-content:center;
+    min-height:75vh;
+    width:100%;
+}
+@media screen and (min-width:768px){
+    .cart-bg{
+        min-height:90vh
+    }
+}
+.cart-content-container{
+    display:flex;
+    flex-direction:column;
+    width:90%;
+    max-width:1100px;
+   
+}
+@media screen and (min-width:768px){
+    .cart-content-container{
+        width:80%;
+        max-width:1100px;
+    }
+}
+.cart-heading{
+    font-family:'Roboto';
+    font-size:25px;
+    font-weight:bold;
+    margin-top:10px;
+    margin-bottom:16px
+}
+.cart-list-products{
+    display:flex;
+    flex-direction:column;
+    padding:0px;
+}
